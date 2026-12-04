@@ -1,9 +1,4 @@
-## Hello!
-My name is Alika Shcherba. I am 20 years old and currently a student of Computer Science at the Higher School of Economics (HSE) in Moscow. 
 
-- 📫 How to reach me:
-  - shcherbaalika@gmail.com
-  - Telegram t.me/alika17
 
 
 <!-- :snake: :computer: 🤖
